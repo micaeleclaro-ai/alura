@@ -1,0 +1,22 @@
+body {
+    background: blue; 
+    color:blak;
+    header{
+        font-size:30px;
+        border-bottom:solid 4px blue;
+        padding:20px;
+    } 
+    .chamada{
+background-color: yellow;
+padding-top: 45px;
+display: flex;
+justify-content: center;
+
+    }
+    .chamada-texto{
+
+     magin:5%;   
+    }
+    img{
+        height: 200px;
+    }
